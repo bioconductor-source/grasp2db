@@ -1,0 +1,8 @@
+{
+  "filename": "grasp2db_1.1.1.tar.gz",
+  "maintainer": "VJ Carey <stvjc@channing.harvard.edu>",
+  "package": "grasp2db",
+  "source_ver": "src/contrib/grasp2db_1.1.1.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/grasp2db_1.1.1.tar.gz",
+  "version": "1.1.1"
+}
